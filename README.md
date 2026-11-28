@@ -427,4 +427,4 @@ Project: [KubeNexa – Three-Tier Application on Kubernetes](https://github.com/
 
 ---
 
-*This project is built as a hands-on DevOps learning initiative to demonstrate containerization, Kubernetes orchestration, networking, security, resource management, and application scaling.*
+
