@@ -181,7 +181,7 @@ KubeNexa-three-teir-application-on-k8s/
 └── README.md
 ```
 
-*The directory tree illustrates the logical organization. Adjust the filenames and database folder name to match the actual repository.*
+*The directory tree illustrate the logical organization. Adjust the filenames and database folder name to match the actual repository.*
 
 ## Deployment Guide
 
